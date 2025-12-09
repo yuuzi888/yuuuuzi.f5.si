@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>所有デバイス情報</title>
+    <style>
+        /* 全体のスタイル */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* ヘッダーとナビゲーション */
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #ccc;
+        }
+
+        /* メインコンテンツのレイアウト */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #1a1a1a;
+        }
+
+        h2.subtitle {
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: normal;
+        }
+        
+        /* 部門ごとの見出し */
+        .category-heading {
+            font-size: 2em;
+            color: #1a1a1a;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+            border-bottom: 3px solid #333; /* 区切り線 */
+        }
+
+        /* デバイス一覧のグリッドレイアウト */
+        .device-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* 300px以上の幅で自動調整 */
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        /* 個別デバイスのカードスタイル */
+        .device-card {
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .device-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        /* デバイス画像 */
+        .device-image {
+            height: 200px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .device-image img {
+            max-width: 100%;
+            max-height: 100%;
+            height: auto;
+            object-fit: cover; /* 画像全体をカバーするように調整 */
+        }
+
+        /* デバイス名 */
+        .device-name {
+            font-size: 1.5em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        /* スペック詳細 */
+        .device-specs {
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        /* 詳細説明 */
+        .device-description {
+            font-size: 0.9em;
+            color: #333;
+            line-height: 1.6;
+            text-align: left;
+            background-color: #f9f9f9;
+            padding: 10px;
+            border-radius: 5px;
+            min-height: 60px; /* ある程度の高さを確保 */
+        }
+    </style>
+</head>
+<body>
+
+    
+
+    <div class="container">
+        <h1>デバイス一覧</h1>
+        <h2 class="subtitle">所有デバイス一覧</h2>
+
+        <h3 class="category-heading">💻 PC部門</h3>
+        <div class="device-list">
+            
+            <div class="device-card">
+                <div class="device-image">
+                    <img src="https://www.dospara.co.jp/on/demandware.static/-/Sites-dospara-catalog-ms/default/dwe313b252/img/large/pc/2025/case_ge-gd_main.png" alt="自作PC">
+                </div>
+                <div class="device-name">自作PC (メインデスクトップ)</div>
+                <div class="device-specs">Core Intel Core i9-14900KF, RTX 4080, 64GB RAM  M.2 SSD 4TB</div>
+                <div class="device-description">
+                    <p>主な用途はゲーム（4K高画質）と動画編集。冷却性能を重視したフルタワーケースを採用し、安定性を確保しています。</p>
+                </div>
+            </div>
+
+             <div class="device-card">
+                <div class="device-image">
+                    <img src="https://i.imgur.com/CBYADV1.jpeg" alt="自作PC">
+                </div>
+                <div class="device-name">キャプチャー用PC</div>
+                <div class="device-specs">Intel Core i7-14700KF, RTX 4080, 64GB RAM  M.2SSD 2TB  HDD 4TB</div>
+                <div class="device-description">
+                    <p>主な用途は配信をする専用のPC時々編集もする。</p>
+                </div>
+            </div>
+
+            <div class="device-card">
+                <div class="device-image">
+                    <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/mbp14-spaceblack-select-202410?wid=904&hei=840&fmt=jpeg&qlt=90&.v=YnlWZDdpMFo0bUpJZnBpZjhKM2M3VGhTSEZFNjlmT2xUUDNBTjljV1BxWVk4UDMvOWNCVUEyZk1VN2FtQlpZWXZvdUZlR0V0VUdJSjBWaDVNVG95Yk15Y0c3T3Y4UWZwZExHUFdTUC9lN28" alt="MacBook Pro M2">
+                </div>
+                <div class="device-name">MacBook Pro (M2 Max)</div>
+                <div class="device-specs">スペースグレイ, 32GB RAM, 1TB SSD</div>
+                <div class="device-description">
+                    <p>外出先でのプログラミングや、簡単な画像・音声編集用のサブ機。バッテリー持ちが非常に良く、カフェなどでの作業に最適です。</p>
+                </div>
+            </div>
+            
+            <div class="device-card">
+                <div class="device-image">
+                    <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/ipad-pro-model-select-gallery-1-202405?wid=5120&hei=2880&fmt=webp&qlt=90&.v=cXN0QTVTNDBtbGIzcy91THBPRThnNE5sSFgwakNWNmlhZ2d5NGpHdllWY09WV3R2ZHdZMXRzTjZIcWdMTlg4eUJQYkhSV3V1dC9oa0s5K3lqMGtUaFYrNkhvSzBtcy9ubWtTZUpaU0lsQ2R1Yy9kL1dQa3EzdWh4Nzk1ZnZTYWY&traceId=1" alt="iPad Pro">
+                </div>
+                <div class="device-name">iPad Pro 11インチ (第4世代)</div>
+                <div class="device-specs">シルバー, 256GB, Apple Pencil 2世代対応</div>
+                <div class="device-description">
+                    <p>主に読書やデジタルノート、イラスト制作に使用。Smart Keyboard Folioも併用し、簡易的な資料作成にも活用しています。</p>
+                </div>
+            </div>
+            
+        </div>
+        
+        <h3 class="category-heading">📱 スマートフォン部門</h3>
+        <div class="device-list">
+            
+            <div class="device-card">
+                <div class="device-image">
+                    <img src="https://www.backmarket.co.jp/cdn-cgi/image/format%3Dauto%2Cquality%3D75%2Cwidth%3D750/https://d2e6ccujb3mkqf.cloudfront.net/18ac33c3-9d79-4667-9762-7f662b89e1e1-1_7153a09c-54c9-4a34-b3d0-68cff70d6502.jpg" alt="iPhone 15 Pro Max">
+                </div>
+                <div class="device-name">iPhone 15 Pro Max</div>
+                <div class="device-specs">ナチュラルチタニウム, 256GB, A17 Pro搭載</div>
+                <div class="device-description">
+                    <p>現在のメインスマートフォン。主にカメラ性能とゲームの快適さを重視して選択。アクションボタンのカスタムが便利です。</p>
+                </div>
+            </div>
+
+            <div class="device-card">
+                <div class="device-image">
+                    <img src="https://www.backmarket.co.jp/cdn-cgi/image/format%3Dauto%2Cquality%3D75%2Cwidth%3D1920/https://d2e6ccujb3mkqf.cloudfront.net/420763c7-247a-4ff5-9edd-264fa97a22e8-1_40020185-866b-47b9-9a4e-ae8732b2cfee.jpg" alt="iPhone 14 Pro">
+                </div>
+                <div class="device-name">iPhone 14 Pro</div>
+                <div class="device-specs">ディープパープル, 128GB, Dynamic Island</div>
+                <div class="device-description">
+                    <p>サブ機、または仕事用として利用中。AOD（常時表示ディスプレイ）対応で使い勝手が良く、コンパクトなサイズ感も気に入っています。</p>
+                </div>
+            </div>
+            
+            <div class="device-card">
+                <div class="device-image">
+                    <img src="https://www.backmarket.co.jp/cdn-cgi/image/format%3Dauto%2Cquality%3D75%2Cwidth%3D750/https://d2e6ccujb3mkqf.cloudfront.net/5d271f12-06f6-49e8-9656-a0493c9bcfca-1_2cb89e82-b884-4f75-b038-4d3b1c9b6029.jpg" alt="iPhone 11">
+                </div>
+                <div class="device-name">iPhone 11</div>
+                <div class="device-specs">ホワイト, 64GB, 予備機</div>
+                <div class="device-description">
+                    <p>主に音楽プレイヤーやバックアップ用の予備機として所有。今でも十分な動作速度があり、MVNOのSIMを入れてたまに持ち出します。</p>
+                </div>
+            </div>
+
+            <div class="device-card">
+                <div class="device-image">
+                    <img src="https://img1.kakaku.k-img.com/images/productimage/fullscale/K0001645487.jpg" alt="Pixel 9">
+                </div>
+                <div class="device-name">Pixel 9</div>
+                <div class="device-specs">Obsidian, 128GB, SIMフリー</div>
+                <div class="device-description">
+                    <p>現行のメインスマートフォン。特にカメラのAI機能が優秀で、日常のスナップ撮影に欠かせません。カスタムROMは入れていません。</p>
+                </div>
+            </div>
+     
+           <h3 class="category-heading">🍆NAS</h3>
+        <div class="device-list">
+        <div class="device-card">
+                <div class="device-image">
+                    <img src="https://img1.kakaku.k-img.com/images/productimage/fullscale/K0001692629.jpg" alt="Pixel 9">
+                </div>
+                <div class="device-name">NASync DXP8800 Plus UGR-NA-000005 </div>
+                <div class="device-specs">ドライブベイ数：4TB HDDx8、M.2 SSDx2 LAN速度：10GbE</div>
+                <div class="device-description">
+                    <p>家族共有用の動画や写真更にPC間で連携したいdataがあったときに使っています。</p>
+                </div>
+            </div>
+
+        </div>
+        
+    </div>
+
+</body>
+</html>
